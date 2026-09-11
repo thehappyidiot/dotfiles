@@ -1,0 +1,11 @@
+[Unit]
+Description=Force correct internal audio card profile (speaker vs headphones)
+After=wireplumber.service pipewire.service
+Requires=wireplumber.service
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/fix-speaker-profile.sh
+
+[Install]
+WantedBy=wireplumber.service
