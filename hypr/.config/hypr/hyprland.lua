@@ -10,6 +10,9 @@ dofile((os.getenv("OMARCHY_PATH") or "/usr/share/omarchy") .. "/default/hypr/boo
 -- keeping core window-manager bindings:
 -- omarchy_preinstalled_bindings = false
 
+-- Use global workspace numbers instead of Omarchy's per-monitor blocks.
+require("hypr.global-workspaces")
+
 -- Load Omarchy defaults.
 require("default.hypr.omarchy")
 
